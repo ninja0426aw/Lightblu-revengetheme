@@ -1,0 +1,53 @@
+{
+  "name": "Torii Ocean Transparent",
+  "description": "Transparent midnight blue theme featuring the Torii gate sky/ocean wallpaper.",
+  "authors": [
+    {
+      "name": "Custom",
+      "id": "0"
+    }
+  ],
+  "semanticColors": {
+    "HEADER_PRIMARY": ["#e6f2ff"],
+    "HEADER_SECONDARY": ["#9bc2eb"],
+    "TEXT_NORMAL": ["#dbeafe"],
+    "TEXT_MUTED": ["#7da4cc"],
+    "INTERACTIVE_NORMAL": ["#9bc2eb"],
+    "INTERACTIVE_HOVER": ["#dbeafe"],
+    "INTERACTIVE_ACTIVE": ["#ffffff"],
+    "INTERACTIVE_MUTED": ["#47688a"],
+    "BACKGROUND_PRIMARY": ["#060d1a8c"],
+    "BACKGROUND_SECONDARY": ["#09132699"],
+    "BACKGROUND_SECONDARY_ALT": ["#050a14b3"],
+    "BACKGROUND_TERTIARY": ["#040811bf"],
+    "BACKGROUND_ACCENT": ["#1d4ed899"],
+    "BACKGROUND_FLOATING": ["#081122e6"],
+    "BACKGROUND_MOBILE_PRIMARY": ["#060d1a8c"],
+    "BACKGROUND_MOBILE_SECONDARY": ["#09132699"],
+    "BACKGROUND_MODIFIER_HOVER": ["#38bdf826"],
+    "BACKGROUND_MODIFIER_ACTIVE": ["#38bdf840"],
+    "BACKGROUND_MODIFIER_SELECTED": ["#2563eb4d"],
+    "BACKGROUND_MODIFIER_ACCENT": ["#38bdf826"],
+    "CHANNELTEXTAREA_BACKGROUND": ["#0b1830a6"],
+    "CHAT_BACKGROUND": ["#060d1a73"],
+    "BORDER_SUBTLE": ["#38bdf826"],
+    "BORDER_STRONG": ["#38bdf84d"]
+  },
+  "rawColors": {
+    "PRIMARY_500": "#091326",
+    "PRIMARY_600": "#060d1a",
+    "PRIMARY_630": "#071020",
+    "PRIMARY_660": "#050a14",
+    "PRIMARY_700": "#040811",
+    "PRIMARY_800": "#03060d",
+    "BRAND_500": "#2563eb",
+    "BRAND_560": "#1d4ed8",
+    "WHITE_500": "#e6f2ff"
+  },
+  "background": {
+    "blur": 0.1,
+    "url": "https://raw.githubusercontent.com/ninja0426aw/Lightblu-revengetheme/main/555cbccd02e7956f96e93a29071dc855.jpg",
+    "alpha": 0.85
+  },
+  "spec": 2
+}
